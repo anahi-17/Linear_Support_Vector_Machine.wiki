@@ -6,11 +6,6 @@ La idea de SVM es simple: el algoritmo crea una línea o un hiperplano que separ
 ### Funcion
 Suponga que tiene un conjunto de datos como se muestra a continuación y necesita clasificar los rectángulos rojos de las elipses azules (digamos positivos de los negativos). 
 Entonces, su tarea es encontrar una línea ideal que separe este conjunto de datos en dos clases (digamos rojo y azul).
-<p align="center">
-<img width="450"
-src=https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2019/07/introduction-to-SVM.png
-raw=true">
-</p>
 
 Pero, como notarán, no hay una línea única que haga el trabajo.
 De hecho, tenemos líneas infinitas que pueden separar estas dos clases. 
