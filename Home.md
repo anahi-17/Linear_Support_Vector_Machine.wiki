@@ -12,10 +12,11 @@ raw=true">
 
 
 ### Contenido
-- [¿Ques es?](#¿Ques es?)
+- [Introducción](#Introducción)
+- [¿Qué es?](#¿Ques-es?)
 - [Función](#Función)
-- [](#)
-- [Codigo](#Codigo)
+- [La forma de SVM para encontrar la mejor linea](#La-forma-de-SVM-para-encontrar-la-mejor-linea)
+- [Código](#Código)
 
 
 ### Colaboradores
