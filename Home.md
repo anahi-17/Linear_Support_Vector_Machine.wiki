@@ -21,7 +21,7 @@ raw=true">
 
 ### Colaboradores
 * **Dorado Ruben** - [Github](https://github.com/)
-* **Enciso Aileen** - [Github](https://github.com/)
-* **Escobedo Eduardo** - [Github](https://github.com/)
+* **Enciso Aileen** - [Github](https://github.com/aileenenciso)
+* **Escobedo Eduardo** - [Github](https://github.com/Eduardoitt)
 * **Estrada Anahi** - [Github](https://github.com/anahi-17)
 * **Flores Alfredo** - [Github](https://github.com/)
