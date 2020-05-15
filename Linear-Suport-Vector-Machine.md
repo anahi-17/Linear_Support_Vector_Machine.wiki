@@ -3,7 +3,7 @@ SVM o Support Vector Machine es un modelo lineal para problemas de clasificació
 Puede resolver problemas lineales y no lineales y funciona bien para muchos problemas prácticos. 
 La idea de SVM es simple: el algoritmo crea una línea o un hiperplano que separa los datos en clases
 
-### Funcion
+### Función
 Suponga que tiene un conjunto de datos como se muestra a continuación y necesita clasificar los rectángulos rojos de las elipses azules (digamos positivos de los negativos). 
 Entonces, su tarea es encontrar una línea ideal que separe este conjunto de datos en dos clases (digamos rojo y azul).
 <p align="center">
