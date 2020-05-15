@@ -12,11 +12,11 @@ raw=true">
 
 
 ### Contenido
-- [Introducción](#Introducción)
-- [¿Qué es?](#¿Ques-es?)
-- [Función](#Función)
-- [La forma de SVM para encontrar la mejor linea](#La-forma-de-SVM-para-encontrar-la-mejor-linea)
-- [Código](#Código)
+- [Introducción]
+- [¿Qué es?]
+- [Función]
+- [La forma de SVM para encontrar la mejor linea]
+- [Código]
 
 
 ### Colaboradores
