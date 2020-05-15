@@ -1,4 +1,4 @@
-### ¿Que es?
+### ¿Qué es?
 SVM o Support Vector Machine es un modelo lineal para problemas de clasificación y regresión
 Puede resolver problemas lineales y no lineales y funciona bien para muchos problemas prácticos. 
 La idea de SVM es simple: el algoritmo crea una línea o un hiperplano que separa los datos en clases
