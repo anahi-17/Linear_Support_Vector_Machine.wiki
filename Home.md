@@ -11,5 +11,9 @@ raw=true">
 </p>
 
 
-## Collaborators
-* **Anahi Estrada** - [Github](https://github.com/anahi-17)
+### Colaboradores
+* **Dorado Ruben** - [Github](https://github.com/)
+* **Enciso Aileen** - [Github](https://github.com/)
+* **Escobedo Eduardo** - [Github](https://github.com/)
+* **Estrada Anahi** - [Github](https://github.com/anahi-17)
+* **Flores Alfredo** - [Github](https://github.com/)
